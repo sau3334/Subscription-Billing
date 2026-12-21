@@ -7,7 +7,7 @@ Laravel 12 API and Blade dashboard with a database queue, shared database cache 
 From the project root, run these commands once on an empty local database.
 
 ```sh
-php -r "if (!file_exists('.env')) copy('.env.example', '.env'); touch('database/database.sqlite');"
+php -r "if (!file_exists('.env')) copy('.env.example', '.env');"
 composer install
 php artisan key:generate
 php artisan migrate --seed
