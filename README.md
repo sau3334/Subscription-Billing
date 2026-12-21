@@ -78,3 +78,7 @@ Pricing uses a 600-second cache keyed by merchant and plan ID. Price changes cre
 
 See [prompt log](prompts/Prompt-Log.md) and [walkthrough guide](WALKTHROUGH.md). Tests use a separate in-memory database with fixed dates and cover leap-year plan changes, proration, forecasts, idempotency, queue chunking, churn, isolation and throttling.
 "# Subscription-Billing" 
+
+
+1 - is the merchant ID and demo-1 is the api key for this merchant Acme
+2 - is the merchant ID and demo-2 is the api key for this merchant Pine
