@@ -87,8 +87,3 @@ Execute automated tests, resolve implementation issues
 and verify the application functionality.
 ```
 
-## Disclosure
-
-This prompt was reconstructed from the completed development
-activities and subsequent configuration requirements.
-It is provided as a reference for reproducing the implementation.
